@@ -4,6 +4,9 @@ A recipient of a reshare-capable share can read share records that exist on ance
 the recipient cannot access. Metadata only: no file contents, no link tokens, no write
 primitive.
 
+The repository name predates the decision to file with VulDB. The package here is built for
+VulDB submission; `vuldb-submission.md` is the field-by-field copy source.
+
 | | |
 |---|---|
 | Vendor | Nextcloud |
